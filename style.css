@@ -1,0 +1,95 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background-image: url("https://i.pinimg.com/1200x/e4/0b/ab/e40bab66a8c1ea47cba6c6b8127f6b80.jpg") ;
+    background-size: cover;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    margin: 0;
+    padding: 20px;
+}
+.title {
+  position: relative;
+  top: 90px; 
+  text-align: center;
+  font-size: 2.5rem;
+  color: #ffffff;
+}
+
+.month {
+    display: none;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;  
+}
+input[type="radio"] {
+    display: none;
+}
+.calendar {
+    position: relative;
+    max-width: 600px;
+    margin: auto;
+}
+#jan:checked ~ .calendar #m-jan,
+#feb:checked ~ .calendar #m-feb,
+#mar:checked ~ .calendar #m-mar,
+#apr:checked ~ .calendar #m-apr,
+#may:checked ~ .calendar #m-may,
+#jun:checked ~ .calendar #m-jun,
+#jul:checked ~ .calendar #m-jul,
+#aug:checked ~ .calendar #m-aug,
+#sep:checked ~ .calendar #m-sep,
+#oct:checked ~ .calendar #m-oct,
+#nov:checked ~ .calendar #m-nov,
+#dec:checked ~ .calendar #m-dec {
+    display: block;
+}
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+}
+.day {
+    font-weight: bold;
+    color: #60a5fa;
+}
+.days div {
+    padding: 10px;
+    border-radius: 6px;
+}
+.days div:hover {
+    background: #334155;
+    cursor: pointer;
+}
+.holiday {
+    background: #071a3a;
+    color: #8f2525;
+    font-weight: bold;
+}
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    font-size: 2rem;
+    padding: 5px;
+    color: #fff;
+    background: rgba(0,0,0,0.4);
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+.prev { left: -40px; }
+.next { right: -40px; }
+
+
